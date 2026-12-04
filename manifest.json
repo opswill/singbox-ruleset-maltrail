@@ -3,98 +3,98 @@
     "exact_duplicates_removed": 0,
     "levels": {
       "1": {
-        "published_entries": 133313,
-        "represented_ips": 183514,
-        "source_unique_ips": 183514,
+        "published_entries": 133262,
+        "represented_ips": 184367,
+        "source_unique_ips": 184367,
         "text_file": "ipsum-level-1.txt",
-        "text_sha256": "bf59928160056d1c2dc5aa0a663d1812f382c0bd2c54ed6069045ae6777a8071",
-        "text_size": 1902191
+        "text_sha256": "3d79e27cc768bd1c4550ea763056faf106c2cb179831e702263dd9c038917f6c",
+        "text_size": 1900995
       },
       "2": {
-        "published_entries": 29116,
-        "represented_ips": 39405,
-        "source_unique_ips": 39405,
+        "published_entries": 28166,
+        "represented_ips": 38837,
+        "source_unique_ips": 38837,
         "text_file": "ipsum-level-2.txt",
-        "text_sha256": "5fcb029eddeeddd0ee976655ecd48d2c2b9fe89f2084253ab3fdcf47dbef8400",
-        "text_size": 420804
+        "text_sha256": "ab35f5ec345d7e9e5b759241e6c03ef4972bc90901fdf67c645adcfef8d07443",
+        "text_size": 406762
       },
       "3": {
-        "published_entries": 12737,
-        "represented_ips": 16990,
-        "source_unique_ips": 16990,
+        "published_entries": 12441,
+        "represented_ips": 17135,
+        "source_unique_ips": 17135,
         "text_file": "ipsum-level-3.txt",
-        "text_sha256": "f55c6c973a32540ff3add3c6426e78978de05f94b62182af79ff792e3b71c935",
-        "text_size": 184428
+        "text_sha256": "f1c5b697f2e988a0bd6fe484052cd66405e63a0d4ab012d06c70ce049fe67a7e",
+        "text_size": 180331
       },
       "4": {
-        "published_entries": 6075,
-        "represented_ips": 7868,
-        "source_unique_ips": 7868,
+        "published_entries": 6062,
+        "represented_ips": 7582,
+        "source_unique_ips": 7582,
         "text_file": "ipsum-level-4.txt",
-        "text_sha256": "eacd1e05ced36f89e6fbaa124d4972b98f26b6483773d7d7c4fa738a278b9c74",
-        "text_size": 88868
+        "text_sha256": "158a1b351b0f3a660bfc45bd3f02ee38903ff8b6a5993bcc6f9fc6a6bed928bb",
+        "text_size": 88789
       },
       "5": {
-        "published_entries": 2396,
-        "represented_ips": 2764,
-        "source_unique_ips": 2764,
+        "published_entries": 2159,
+        "represented_ips": 2436,
+        "source_unique_ips": 2436,
         "text_file": "ipsum-level-5.txt",
-        "text_sha256": "8e331f1be80cdc42a84530e6ccf84e25c8d8aa02c9bc812a3a25c542606ae491",
-        "text_size": 34912
+        "text_sha256": "e3a7db4f9223f95303bc8c5fbc66c4f117d9c8499621db9c0b362e2fdcc4650d",
+        "text_size": 31333
       },
       "6": {
-        "published_entries": 677,
-        "represented_ips": 729,
-        "source_unique_ips": 729,
+        "published_entries": 541,
+        "represented_ips": 571,
+        "source_unique_ips": 571,
         "text_file": "ipsum-level-6.txt",
-        "text_sha256": "665fc714777073b729fdaa12d80bc58297dda484680b72ffc8088cd95927ab61",
-        "text_size": 9781
+        "text_sha256": "14745385b29922aa729f7b732d4948219d50b1f6a4f5d4c2c8900519b26fe236",
+        "text_size": 7770
       },
       "7": {
-        "published_entries": 167,
-        "represented_ips": 175,
-        "source_unique_ips": 175,
+        "published_entries": 108,
+        "represented_ips": 113,
+        "source_unique_ips": 113,
         "text_file": "ipsum-level-7.txt",
-        "text_sha256": "15e6c97101c2c31ad64edd56ee1ab8363597390185bd35b13c4af8f11b5adb65",
-        "text_size": 2408
+        "text_sha256": "06257144c3da9328283971e948d0cddb1954307b9fd40964e19a783559e352c0",
+        "text_size": 1545
       },
       "8": {
-        "published_entries": 36,
-        "represented_ips": 39,
-        "source_unique_ips": 39,
+        "published_entries": 27,
+        "represented_ips": 30,
+        "source_unique_ips": 30,
         "text_file": "ipsum-level-8.txt",
-        "text_sha256": "b003c67518b26c1435634ce75d356306e698c39a9a7bccecb7a668b3b1a903c1",
-        "text_size": 525
+        "text_sha256": "e7bd11cee02a8b0f0246eeaefb801a9dbef1a92aff5a688edc134a85ecff03ab",
+        "text_size": 389
       }
     },
-    "raw_rows": 183514,
-    "unique_ips": 183514
+    "raw_rows": 184367,
+    "unique_ips": 184367
   },
   "maltrail_malware_domains": {
     "exact_duplicates_removed": 0,
     "full_text_file": "maltrail-malware-domains-full.txt",
-    "full_text_sha256": "38030112ac8a12921e3d1cc77323ff97856f5485428723fb9e8b9359635ccdd3",
-    "full_text_size": 22516232,
-    "published_domain_suffixes": 1000462,
-    "raw_rows": 1176994,
-    "suffix_redundant_removed": 176532,
+    "full_text_sha256": "9457bb2623536133d96ba444444091670e716fc13a41023b8608914939e94583",
+    "full_text_size": 22621163,
+    "published_domain_suffixes": 1006544,
+    "raw_rows": 1184108,
+    "suffix_redundant_removed": 177564,
     "text_file": "maltrail-malware-domains.txt",
-    "text_sha256": "e6a3db73a4a7fdcb4bf00ea686fbab0cea2431cdd75ae90678ee91005fac5a35",
-    "text_size": 18881787,
-    "unique_domains": 1176994
+    "text_sha256": "1b7f301bdda82759a3c88cafafb3258b3e8761a6942f05ba294d3039e4e4c4fc",
+    "text_size": 18964812,
+    "unique_domains": 1184108
   },
   "ruleset_source_format_version": 2,
   "sources": {
     "ipsum": {
-      "commit": "d004f01941a37f84506874e0d9cb2f41b875bb4d",
+      "commit": "2af0acf0faa00aa95adcaf5f869e81ff5fc55f68",
       "repository": "stamparm/ipsum",
-      "upstream_sha256": "77ee6318e7b92ef34b6959f20b8cc686d125850272e0f447d5cb787ac03240d5"
+      "upstream_sha256": "486c1d4735e5aa051c0687ea98cbe756c08ff66293f8ff75ffac06c0c0148e6b"
     },
     "maltrail_trails": {
       "asset": "maltrail-malware-domains.txt",
-      "release": "content-20261203-0903",
+      "release": "content-20261204-0818",
       "repository": "stamparm/trails",
-      "upstream_sha256": "52811557b428c643363dc6350825f857c07b24610626d44326f43272e30504cb"
+      "upstream_sha256": "c931dbb02aec6c71774b708f74f40f61bb8ba03f82efbd77d986890062a1578f"
     }
   }
 }
