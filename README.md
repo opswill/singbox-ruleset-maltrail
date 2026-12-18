@@ -19,18 +19,18 @@ Levels 1-8 are generated from one pinned `ipsum.txt` snapshot. Duplicate IPs are
 
 The source is the official `maltrail-malware-domains.txt` derived from Maltrail Trails `malware/` content.
 
-- Raw rows: 1,204,971
-- Unique domains after exact de-duplication: 1,204,971
+- Raw rows: 1,205,247
+- Unique domains after exact de-duplication: 1,205,247
 - Exact duplicate rows removed: 0
-- Redundant child suffixes removed: 180,936
-- Published `domain_suffix` entries: 1,024,035
+- Redundant child suffixes removed: 180,977
+- Published `domain_suffix` entries: 1,024,270
 
 Suffix compaction is label-aware: a child such as `a.example.com` is removed only when `example.com` itself exists in the source list. A string such as `badexample.com` is not considered a child of `example.com`.
 
 ## Source snapshots
 
 - IPsum commit: `200fa1557965a53aa52a5a062cb5e0a9a6bd73d9`
-- Maltrail Trails release: `content-20261216-2145`
+- Maltrail Trails release: `content-20261217-2249`
 - sing-box compiler: `v1.14.0`
 - sing-box source rule-set version: `2`
 
