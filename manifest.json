@@ -73,15 +73,15 @@
   "maltrail_malware_domains": {
     "exact_duplicates_removed": 0,
     "full_text_file": "maltrail-malware-domains-full.txt",
-    "full_text_sha256": "4c82b9dafdee284e3f418d6b3d6827be427dce0fec0081704c56b798d8602263",
-    "full_text_size": 23004753,
-    "published_domain_suffixes": 1024035,
-    "raw_rows": 1204971,
-    "suffix_redundant_removed": 180936,
+    "full_text_sha256": "1e5c6a9e0e44b5990b0f19638bec87fab659309940e5dedf13298ac2d407a42c",
+    "full_text_size": 23009978,
+    "published_domain_suffixes": 1024270,
+    "raw_rows": 1205247,
+    "suffix_redundant_removed": 180977,
     "text_file": "maltrail-malware-domains.txt",
-    "text_sha256": "504e6048bc938030e0aa8ede33df26d0acbf838189becc87e5b1f43b0ef202d0",
-    "text_size": 19273201,
-    "unique_domains": 1204971
+    "text_sha256": "f43ebe8260613b098f5a673a3d1bc6b74112a3402704a404078f52d6ded22cf1",
+    "text_size": 19277433,
+    "unique_domains": 1205247
   },
   "ruleset_source_format_version": 2,
   "sources": {
@@ -92,9 +92,9 @@
     },
     "maltrail_trails": {
       "asset": "maltrail-malware-domains.txt",
-      "release": "content-20261216-2145",
+      "release": "content-20261217-2249",
       "repository": "stamparm/trails",
-      "upstream_sha256": "9b562417ff30af7f1c969ea6955694c5213a9b9ee8a87cbc3d75f0523d095528"
+      "upstream_sha256": "0e0a9eefc7e6eaefd198966ccf7ff3d1d9dbe9a743ffc0f01fdb18e4509536ad"
     }
   }
 }
