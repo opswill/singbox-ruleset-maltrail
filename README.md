@@ -6,31 +6,31 @@ Levels 1-8 are generated from one pinned `ipsum.txt` snapshot. Duplicate IPs are
 
 | Level | Unique IPs | Published IP/CIDR entries | Entry reduction |
 |---:|---:|---:|---:|
-| 1 | 150,467 | 103,077 | 31.50% |
-| 2 | 42,105 | 31,322 | 25.61% |
-| 3 | 19,526 | 14,691 | 24.76% |
-| 4 | 9,549 | 7,423 | 22.26% |
-| 5 | 4,041 | 3,440 | 14.87% |
-| 6 | 1,461 | 1,334 | 8.69% |
-| 7 | 395 | 369 | 6.58% |
-| 8 | 78 | 74 | 5.13% |
+| 1 | 153,065 | 105,749 | 30.91% |
+| 2 | 43,478 | 32,472 | 25.31% |
+| 3 | 20,268 | 15,317 | 24.43% |
+| 4 | 9,821 | 7,635 | 22.26% |
+| 5 | 4,232 | 3,666 | 13.37% |
+| 6 | 1,511 | 1,389 | 8.07% |
+| 7 | 411 | 397 | 3.41% |
+| 8 | 81 | 79 | 2.47% |
 
 ## Maltrail malware domains
 
 The source is the official `maltrail-malware-domains.txt` derived from Maltrail Trails `malware/` content.
 
-- Raw rows: 1,205,247
-- Unique domains after exact de-duplication: 1,205,247
+- Raw rows: 1,205,495
+- Unique domains after exact de-duplication: 1,205,495
 - Exact duplicate rows removed: 0
-- Redundant child suffixes removed: 180,977
-- Published `domain_suffix` entries: 1,024,270
+- Redundant child suffixes removed: 181,035
+- Published `domain_suffix` entries: 1,024,460
 
 Suffix compaction is label-aware: a child such as `a.example.com` is removed only when `example.com` itself exists in the source list. A string such as `badexample.com` is not considered a child of `example.com`.
 
 ## Source snapshots
 
-- IPsum commit: `200fa1557965a53aa52a5a062cb5e0a9a6bd73d9`
-- Maltrail Trails release: `content-20261217-2249`
+- IPsum commit: `4db324cd441db1fdad06829ba104302896781a95`
+- Maltrail Trails release: `content-20261218-2249`
 - sing-box source rule-set version: `2`
 
 ## Files
