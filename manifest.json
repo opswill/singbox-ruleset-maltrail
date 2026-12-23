@@ -3,122 +3,122 @@
     "exact_duplicates_removed": 0,
     "levels": {
       "1": {
-        "published_entries": 110367,
-        "represented_ips": 157130,
-        "source_unique_ips": 157130,
+        "published_entries": 109493,
+        "represented_ips": 156132,
+        "source_unique_ips": 156132,
         "srs_file": "ipsum-level-1.srs",
-        "srs_sha256": "a4ff3d2ad5f280ff979efd4fe96552e27cace4b2f5161266800ba4b83be1964f",
-        "srs_size": 282040,
+        "srs_sha256": "693130d574329350011afe1be70a1135e60ad764f34333f9e22700daa82aac95",
+        "srs_size": 280007,
         "text_file": "ipsum-level-1.txt",
-        "text_sha256": "272e0e1a0debdd1b87b476180cbca706a949774c1a07272a370360708bcebde8",
-        "text_size": 1598024
+        "text_sha256": "d99f8e1999ecf04ab7f0137e05564cf2b9af961f9c8e7dfd4c08ae4926faa003",
+        "text_size": 1584531
       },
       "2": {
-        "published_entries": 34510,
-        "represented_ips": 45573,
-        "source_unique_ips": 45573,
+        "published_entries": 33733,
+        "represented_ips": 45137,
+        "source_unique_ips": 45137,
         "srs_file": "ipsum-level-2.srs",
-        "srs_sha256": "e7865adfd11e45ebb2682f88931de6e44dddc63ab846f5681525c535bc271a17",
-        "srs_size": 91540,
+        "srs_sha256": "e23049a02f7dd0982ed3bfbba21c0905de62df4af9bd60430ee8c9b3940819fa",
+        "srs_size": 90255,
         "text_file": "ipsum-level-2.txt",
-        "text_sha256": "f8d6a0e412b660e85a70d60cc932e892b4d8ad374c127ad3b9db62f3456da0d9",
-        "text_size": 498456
+        "text_sha256": "efbe0974e6f05162659ec56259e69ae82d01b1dc12454f9b1a913080603cc5d0",
+        "text_size": 487541
       },
       "3": {
-        "published_entries": 15254,
-        "represented_ips": 19767,
-        "source_unique_ips": 19767,
+        "published_entries": 15464,
+        "represented_ips": 20484,
+        "source_unique_ips": 20484,
         "srs_file": "ipsum-level-3.srs",
-        "srs_sha256": "5a93c3a49580960daf2db0ae667e2a083abc542b590b202fbed83d35b589c626",
-        "srs_size": 42873,
+        "srs_sha256": "1c392f3adef24c7154865d84deb428c683c0a37ed6cc969d3d2d7fd5bd88af50",
+        "srs_size": 43186,
         "text_file": "ipsum-level-3.txt",
-        "text_sha256": "e2edd9871639f1a45b0d81666808ba3febb5d147ae57824785871bd8dd95fcac",
-        "text_size": 220930
+        "text_sha256": "0426a5a40531df157dd253926582f1e3992f1e39d23aa64678454ea0ea893c49",
+        "text_size": 224000
       },
       "4": {
-        "published_entries": 7224,
-        "represented_ips": 9112,
-        "source_unique_ips": 9112,
+        "published_entries": 7732,
+        "represented_ips": 9816,
+        "source_unique_ips": 9816,
         "srs_file": "ipsum-level-4.srs",
-        "srs_sha256": "b976748aceeefad796a1aae4844de1b367bd6cc04d21fa51ff388976ad3b7ebd",
-        "srs_size": 20750,
+        "srs_sha256": "42d69e2172afcbdf27476f55ba19ca9970e2217fdc65fa0236dcdc4c90f9e81a",
+        "srs_size": 21853,
         "text_file": "ipsum-level-4.txt",
-        "text_sha256": "05fab135770e9c97248894cf1249a365fb3997f1385cebee08724c8ce8b499e9",
-        "text_size": 105394
+        "text_sha256": "176b2e02503a7daf574b42d6694b20e4d3e566e96362528f5c6a0c9ebb5d3894",
+        "text_size": 112646
       },
       "5": {
-        "published_entries": 3318,
-        "represented_ips": 3935,
-        "source_unique_ips": 3935,
+        "published_entries": 3187,
+        "represented_ips": 3866,
+        "source_unique_ips": 3866,
         "srs_file": "ipsum-level-5.srs",
-        "srs_sha256": "8d3f09ffb9842a028298d23d18b2206e3ab5794ead63559f74e72f4409a0bd51",
-        "srs_size": 9602,
+        "srs_sha256": "06f85aef12d50313934cabe2e35c0235337355fe52e110fd7e88fe2cc0bcf45e",
+        "srs_size": 9248,
         "text_file": "ipsum-level-5.txt",
-        "text_sha256": "ebeb2458d64819ef18896364d72c3dc8f562fe146e935943a0cc97160e943e6a",
-        "text_size": 48395
+        "text_sha256": "c20292fddf561c7ac212cc7ac1c5a5841c20b79fafee58d3173059025bc7ba4e",
+        "text_size": 46660
       },
       "6": {
-        "published_entries": 1326,
-        "represented_ips": 1506,
-        "source_unique_ips": 1506,
+        "published_entries": 1085,
+        "represented_ips": 1269,
+        "source_unique_ips": 1269,
         "srs_file": "ipsum-level-6.srs",
-        "srs_sha256": "9a50759994afdf27b0edf010263093a6806dbc40f68cb52211288aaf36132f7b",
-        "srs_size": 3953,
+        "srs_sha256": "8b7353a3f4c641e55645871dcacfb6a02cfffd483756d600a65ceed759b9edbd",
+        "srs_size": 3062,
         "text_file": "ipsum-level-6.txt",
-        "text_sha256": "57ee880eef1de01226da70b2a53f57d17ba2944d182d88e907e04fc5dfb91da1",
-        "text_size": 19243
+        "text_sha256": "26c811c12b6feaedc0f7aa5c0d5148541d5be086527fa80b3bb20d2336c3ff4f",
+        "text_size": 15968
       },
       "7": {
-        "published_entries": 445,
-        "represented_ips": 476,
-        "source_unique_ips": 476,
+        "published_entries": 365,
+        "represented_ips": 402,
+        "source_unique_ips": 402,
         "srs_file": "ipsum-level-7.srs",
-        "srs_sha256": "26a04aa3d7a9cb80be791fdd6a14771afb724939b6a847463a90ce18306225ea",
-        "srs_size": 1453,
+        "srs_sha256": "eece5ae03902c0a2b82373915c5884c6add6124dbcc3330823167bc380502155",
+        "srs_size": 1062,
         "text_file": "ipsum-level-7.txt",
-        "text_sha256": "8231012db37d06c483eec9b01bc3efbabb2b3c6c0535f7d926cc5864678fc900",
-        "text_size": 6380
+        "text_sha256": "2ba2e2e0183b2fcf6db53b93015ee73b337c453bb1faa03dc6fc6cfac3c8abbd",
+        "text_size": 5279
       },
       "8": {
-        "published_entries": 108,
-        "represented_ips": 112,
-        "source_unique_ips": 112,
+        "published_entries": 77,
+        "represented_ips": 82,
+        "source_unique_ips": 82,
         "srs_file": "ipsum-level-8.srs",
-        "srs_sha256": "2b23369b6e36fca268e6e1575d615fc20a4803ad879d048e525af2f6e6d5effe",
-        "srs_size": 458,
+        "srs_sha256": "dfb1dcb0ea28f78d1503748253191bf61e4df642f2f2a67261983656be4efdbd",
+        "srs_size": 323,
         "text_file": "ipsum-level-8.txt",
-        "text_sha256": "3f691a97a1188a87001daa5ed0d0798a54082463948e8a2db7c7fda412e72f3e",
-        "text_size": 1545
+        "text_sha256": "c02264a0be081181dd39fb9ddfc9782cfba614a90db4d658d17d74d86000a71d",
+        "text_size": 1095
       }
     },
-    "raw_rows": 157130,
-    "unique_ips": 157130
+    "raw_rows": 156132,
+    "unique_ips": 156132
   },
   "maltrail_malware_domains": {
     "exact_duplicates_removed": 0,
-    "published_domain_suffixes": 1038076,
-    "raw_rows": 1230217,
+    "published_domain_suffixes": 1039575,
+    "raw_rows": 1232444,
     "srs_file": "maltrail-malware-domains.srs",
-    "srs_sha256": "035ec3e8d73bb87d861c06c57ef2a33a7badc8c83909e73150a69b14303c834e",
-    "srs_size": 6538118,
-    "suffix_redundant_removed": 192141,
+    "srs_sha256": "741820e67ea95fbc97bd6b02127dac56a77e925021d2864376e8910b30da60e5",
+    "srs_size": 6547337,
+    "suffix_redundant_removed": 192869,
     "text_file": "maltrail-malware-domains.txt",
-    "text_sha256": "9c6c6e77011f03803fdb0e661bc535e7cb13bdc1edcfa458ba82cc3273e2a4cf",
-    "text_size": 19534094,
-    "unique_domains": 1230217
+    "text_sha256": "82672ea4c54339e76efd94f8a0693baedd4f0b751ce622927da14191a2ebca54",
+    "text_size": 19556256,
+    "unique_domains": 1232444
   },
   "ruleset_source_format_version": 2,
   "sources": {
     "ipsum": {
-      "commit": "489a767fc05e53c2d4f5e56411d82a89ee197020",
+      "commit": "74561b62d292dfa57a2a420234d2bd17dd2d2931",
       "repository": "stamparm/ipsum",
-      "upstream_sha256": "d31091e6293c28e30a8e7635824899fa19b43981417cafc38ebf4d6726785b72"
+      "upstream_sha256": "dae48d412bfb91871c49284e9ee8b09abf73e3ca04503a1d6d53c1c0b4bee202"
     },
     "maltrail_trails": {
       "asset": "maltrail-malware-domains.txt",
-      "release": "content-20261222-0126",
+      "release": "content-20261222-2350",
       "repository": "stamparm/trails",
-      "upstream_sha256": "fa55a3079716f09b13fb95b9faae32e35cf5bc5094a8b6cb9401acc3d54bab1a"
+      "upstream_sha256": "b02e949d58d852067470d38bd7a95438749a636e75a594598eb679b27340ac26"
     },
     "sing_box": {
       "version": "v1.14.0"
